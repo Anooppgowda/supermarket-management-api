@@ -15,6 +15,7 @@ from app.routers.product import router as product_router
 from app.routers.customers import router as customers_router
 from app.routers.suppliers import router as suppliers_router
 from app.routers.sales import router as sales_router
+from app.routers.reports import router as reports_router
 
 
 Base.metadata.create_all(bind=engine)
@@ -32,6 +33,7 @@ app.include_router(product_router)
 app.include_router(customers_router)
 app.include_router(suppliers_router)
 app.include_router(sales_router)
+app.include_router(reports_router)
 
 
 @app.get("/")
